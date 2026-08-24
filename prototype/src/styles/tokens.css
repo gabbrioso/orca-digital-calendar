@@ -1,0 +1,77 @@
+:root {
+  --navy-900: #152c4a;
+  --navy-800: #1b365d;
+  --navy-700: #234675;
+  --blue-700: #1d4ed8;
+  --blue-600: #2563eb;
+  --blue-500: #3b82f6;
+  --blue-100: #dbeafe;
+  --blue-50: #eff6ff;
+  --red-600: #dc2626;
+  --red-500: #ef4444;
+  --red-100: #fce7e7;
+  --orange-500: #f59e0b;
+  --orange-100: #ffedd5;
+  --yellow-500: #eab308;
+  --yellow-100: #fef3c7;
+  --green-600: #16a34a;
+  --green-500: #22c55e;
+  --green-100: #dcfce7;
+  --purple-600: #7c3aed;
+  --purple-100: #ede9fe;
+  --gray-950: #111111;
+  --gray-800: #1f2937;
+  --gray-600: #4b5563;
+  --gray-400: #9ca3af;
+  --gray-200: #e5e7eb;
+  --gray-100: #f3f4f6;
+  --gray-50: #f7f8fa;
+  --white: #ffffff;
+  --black: #000000;
+
+  --bg-canvas: var(--gray-50);
+  --bg-surface: var(--white);
+  --bg-subtle: var(--gray-100);
+  --bg-inverse: var(--navy-800);
+  --bg-brand: var(--blue-600);
+  --bg-success: var(--green-500);
+  --bg-today: var(--blue-50);
+
+  --text-primary: var(--gray-950);
+  --text-secondary: var(--gray-600);
+  --text-tertiary: var(--gray-400);
+  --text-inverse: var(--white);
+  --text-brand: var(--blue-600);
+  --text-success: var(--green-600);
+
+  --icon-default: var(--gray-600);
+  --icon-active: var(--blue-600);
+  --border: var(--gray-200);
+  --border-strong: var(--gray-400);
+
+  --member-dad: var(--blue-500);
+  --member-dad-soft: var(--blue-100);
+  --member-mom: var(--red-500);
+  --member-mom-soft: var(--red-100);
+  --member-tim: var(--yellow-500);
+  --member-tim-soft: var(--yellow-100);
+  --member-alex: var(--green-600);
+  --member-alex-soft: var(--green-100);
+  --member-all: var(--purple-600);
+  --member-all-soft: var(--purple-100);
+  --reward-points: var(--orange-500);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 8px 24px rgba(17, 17, 17, 0.06);
+  --font: "Work Sans Variable", "Work Sans", sans-serif;
+
+  --wall-w: 1920px;
+  --wall-h: 1080px;
+  --phone-w: 393px;
+  --phone-h: 852px;
+}

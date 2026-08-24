@@ -1,0 +1,10 @@
+.cursor/
+node_modules/
+dist/
+.vercel/
+*.local
+.DS_Store
+Thumbs.db
+prototype/node_modules/
+prototype/dist/
+prototype/.vercel/
