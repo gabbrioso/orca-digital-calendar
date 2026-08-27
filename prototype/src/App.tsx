@@ -1,4 +1,5 @@
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
+import { Analytics } from "@vercel/analytics/react";
 import { HouseholdProvider } from "./data/store";
 import { PrototypeNoticeProvider } from "./components/PrototypeNotice";
 import { Microinteractions } from "./components/Microinteractions";
@@ -37,6 +38,7 @@ export default function App() {
           </Routes>
           </div>
         </BrowserRouter>
+        <Analytics />
       </PrototypeNoticeProvider>
     </HouseholdProvider>
   );
